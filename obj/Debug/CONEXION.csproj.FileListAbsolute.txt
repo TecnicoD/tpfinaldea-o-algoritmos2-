@@ -1,0 +1,104 @@
+C:\Users\Ematp\source\repos\act\CONEXION\bin\Debug\BASE.accdb
+C:\Users\Ematp\source\repos\act\CONEXION\bin\Debug\CONEXION.exe.config
+C:\Users\Ematp\source\repos\act\CONEXION\bin\Debug\CONEXION.exe
+C:\Users\Ematp\source\repos\act\CONEXION\bin\Debug\CONEXION.pdb
+C:\Users\Ematp\source\repos\act\CONEXION\obj\Debug\CONEXION.csproj.AssemblyReference.cache
+C:\Users\Ematp\source\repos\act\CONEXION\obj\Debug\CONEXION.Form1.resources
+C:\Users\Ematp\source\repos\act\CONEXION\obj\Debug\CONEXION.Properties.Resources.resources
+C:\Users\Ematp\source\repos\act\CONEXION\obj\Debug\CONEXION.csproj.GenerateResource.cache
+C:\Users\Ematp\source\repos\act\CONEXION\obj\Debug\CONEXION.csproj.CoreCompileInputs.cache
+C:\Users\Ematp\source\repos\act\CONEXION\obj\Debug\CONEXION.exe
+C:\Users\Ematp\source\repos\act\CONEXION\obj\Debug\CONEXION.pdb
+F:\1\c#\CONEXION\bin\Debug\BASE.accdb
+F:\1\c#\CONEXION\bin\Debug\CONEXION.exe.config
+F:\1\c#\CONEXION\bin\Debug\CONEXION.exe
+F:\1\c#\CONEXION\bin\Debug\CONEXION.pdb
+F:\1\c#\CONEXION\obj\Debug\CONEXION.csproj.AssemblyReference.cache
+F:\1\c#\CONEXION\obj\Debug\CONEXION.Form1.resources
+F:\1\c#\CONEXION\obj\Debug\CONEXION.Properties.Resources.resources
+F:\1\c#\CONEXION\obj\Debug\CONEXION.csproj.GenerateResource.cache
+F:\1\c#\CONEXION\obj\Debug\CONEXION.csproj.CoreCompileInputs.cache
+F:\1\c#\CONEXION\obj\Debug\CONEXION.exe
+F:\1\c#\CONEXION\obj\Debug\CONEXION.pdb
+D:\1(COSAS MIAS)\c#\CONEXION\bin\Debug\BASE.accdb
+D:\1(COSAS MIAS)\c#\CONEXION\bin\Debug\CONEXION.exe.config
+D:\1(COSAS MIAS)\c#\CONEXION\bin\Debug\CONEXION.exe
+D:\1(COSAS MIAS)\c#\CONEXION\bin\Debug\CONEXION.pdb
+D:\1(COSAS MIAS)\c#\CONEXION\obj\Debug\CONEXION.csproj.AssemblyReference.cache
+D:\1(COSAS MIAS)\c#\CONEXION\obj\Debug\CONEXION.exe.config
+D:\1(COSAS MIAS)\c#\CONEXION\obj\Debug\CONEXION.Form1.resources
+D:\1(COSAS MIAS)\c#\CONEXION\obj\Debug\CONEXION.Properties.Resources.resources
+D:\1(COSAS MIAS)\c#\CONEXION\obj\Debug\CONEXION.csproj.GenerateResource.cache
+D:\1(COSAS MIAS)\c#\CONEXION\obj\Debug\CONEXION.csproj.CoreCompileInputs.cache
+D:\1(COSAS MIAS)\c#\CONEXION\obj\Debug\CONEXION.exe
+D:\1(COSAS MIAS)\c#\CONEXION\obj\Debug\CONEXION.pdb
+D:\1(COSAS MIAS)\c#\ultimos\CONEXION\bin\Debug\BASE.accdb
+D:\1(COSAS MIAS)\c#\ultimos\CONEXION\bin\Debug\CONEXION.exe.config
+D:\1(COSAS MIAS)\c#\ultimos\CONEXION\bin\Debug\CONEXION.exe
+D:\1(COSAS MIAS)\c#\ultimos\CONEXION\bin\Debug\CONEXION.pdb
+D:\1(COSAS MIAS)\c#\ultimos\CONEXION\obj\Debug\CONEXION.csproj.AssemblyReference.cache
+D:\1(COSAS MIAS)\c#\ultimos\CONEXION\obj\Debug\CONEXION.exe.config
+D:\1(COSAS MIAS)\c#\ultimos\CONEXION\obj\Debug\CONEXION.Form1.resources
+D:\1(COSAS MIAS)\c#\ultimos\CONEXION\obj\Debug\CONEXION.Properties.Resources.resources
+D:\1(COSAS MIAS)\c#\ultimos\CONEXION\obj\Debug\CONEXION.csproj.GenerateResource.cache
+D:\1(COSAS MIAS)\c#\ultimos\CONEXION\obj\Debug\CONEXION.csproj.CoreCompileInputs.cache
+D:\1(COSAS MIAS)\c#\ultimos\CONEXION\obj\Debug\CONEXION.exe
+D:\1(COSAS MIAS)\c#\ultimos\CONEXION\obj\Debug\CONEXION.pdb
+D:\1(COSAS MIAS)\c#\TpFinal\bin\Debug\BASE.accdb
+D:\1(COSAS MIAS)\c#\TpFinal\bin\Debug\CONEXION.exe.config
+D:\1(COSAS MIAS)\c#\TpFinal\bin\Debug\CONEXION.exe
+D:\1(COSAS MIAS)\c#\TpFinal\bin\Debug\CONEXION.pdb
+D:\1(COSAS MIAS)\c#\TpFinal\obj\Debug\CONEXION.csproj.AssemblyReference.cache
+D:\1(COSAS MIAS)\c#\TpFinal\obj\Debug\CONEXION.exe.config
+D:\1(COSAS MIAS)\c#\TpFinal\obj\Debug\CONEXION.Form1.resources
+D:\1(COSAS MIAS)\c#\TpFinal\obj\Debug\CONEXION.Properties.Resources.resources
+D:\1(COSAS MIAS)\c#\TpFinal\obj\Debug\CONEXION.csproj.GenerateResource.cache
+D:\1(COSAS MIAS)\c#\TpFinal\obj\Debug\CONEXION.csproj.CoreCompileInputs.cache
+D:\1(COSAS MIAS)\c#\TpFinal\obj\Debug\CONEXION.exe
+D:\1(COSAS MIAS)\c#\TpFinal\obj\Debug\CONEXION.pdb
+F:\1(COSAS MIAS)\c#\TpFinal\bin\Debug\BASE.accdb
+F:\1(COSAS MIAS)\c#\TpFinal\bin\Debug\CONEXION.exe.config
+F:\1(COSAS MIAS)\c#\TpFinal\bin\Debug\CONEXION.exe
+F:\1(COSAS MIAS)\c#\TpFinal\bin\Debug\CONEXION.pdb
+F:\1(COSAS MIAS)\c#\TpFinal\obj\Debug\CONEXION.csproj.AssemblyReference.cache
+F:\1(COSAS MIAS)\c#\TpFinal\obj\Debug\CONEXION.Form1.resources
+F:\1(COSAS MIAS)\c#\TpFinal\obj\Debug\CONEXION.Properties.Resources.resources
+F:\1(COSAS MIAS)\c#\TpFinal\obj\Debug\CONEXION.csproj.GenerateResource.cache
+F:\1(COSAS MIAS)\c#\TpFinal\obj\Debug\CONEXION.csproj.CoreCompileInputs.cache
+F:\1(COSAS MIAS)\c#\TpFinal\obj\Debug\CONEXION.exe
+F:\1(COSAS MIAS)\c#\TpFinal\obj\Debug\CONEXION.pdb
+F:\TpFinal\bin\Debug\BASE.accdb
+F:\TpFinal\bin\Debug\CONEXION.exe.config
+F:\TpFinal\bin\Debug\CONEXION.exe
+F:\TpFinal\bin\Debug\CONEXION.pdb
+F:\TpFinal\obj\Debug\CONEXION.csproj.AssemblyReference.cache
+F:\TpFinal\obj\Debug\CONEXION.Form1.resources
+F:\TpFinal\obj\Debug\CONEXION.Properties.Resources.resources
+F:\TpFinal\obj\Debug\CONEXION.csproj.GenerateResource.cache
+F:\TpFinal\obj\Debug\CONEXION.csproj.CoreCompileInputs.cache
+F:\TpFinal\obj\Debug\CONEXION.exe
+F:\TpFinal\obj\Debug\CONEXION.pdb
+D:\TpFinal\bin\Debug\BASE.accdb
+D:\TpFinal\bin\Debug\CONEXION.exe.config
+D:\TpFinal\bin\Debug\CONEXION.exe
+D:\TpFinal\bin\Debug\CONEXION.pdb
+D:\TpFinal\obj\Debug\CONEXION.csproj.AssemblyReference.cache
+D:\TpFinal\obj\Debug\CONEXION.exe.config
+D:\TpFinal\obj\Debug\CONEXION.Form1.resources
+D:\TpFinal\obj\Debug\CONEXION.Properties.Resources.resources
+D:\TpFinal\obj\Debug\CONEXION.csproj.GenerateResource.cache
+D:\TpFinal\obj\Debug\CONEXION.csproj.CoreCompileInputs.cache
+D:\TpFinal\obj\Debug\CONEXION.exe
+D:\TpFinal\obj\Debug\CONEXION.pdb
+C:\Users\D\Desktop\c#\TpFinal\bin\Debug\BASE.accdb
+C:\Users\D\Desktop\c#\TpFinal\bin\Debug\CONEXION.exe.config
+C:\Users\D\Desktop\c#\TpFinal\bin\Debug\CONEXION.exe
+C:\Users\D\Desktop\c#\TpFinal\bin\Debug\CONEXION.pdb
+C:\Users\D\Desktop\c#\TpFinal\obj\Debug\CONEXION.csproj.AssemblyReference.cache
+C:\Users\D\Desktop\c#\TpFinal\obj\Debug\CONEXION.exe.config
+C:\Users\D\Desktop\c#\TpFinal\obj\Debug\CONEXION.Form1.resources
+C:\Users\D\Desktop\c#\TpFinal\obj\Debug\CONEXION.Properties.Resources.resources
+C:\Users\D\Desktop\c#\TpFinal\obj\Debug\CONEXION.csproj.GenerateResource.cache
+C:\Users\D\Desktop\c#\TpFinal\obj\Debug\CONEXION.csproj.CoreCompileInputs.cache
+C:\Users\D\Desktop\c#\TpFinal\obj\Debug\CONEXION.exe
+C:\Users\D\Desktop\c#\TpFinal\obj\Debug\CONEXION.pdb
